@@ -24,3 +24,9 @@ Pictures/**/*
 
 # Allow only the Pages directory within Pictures
 !Pictures/Pages/image.png
+
+# Include Outputs folder
+!/Outputs/
+
+# Ignore everything inside Outputs
+Outputs/*
