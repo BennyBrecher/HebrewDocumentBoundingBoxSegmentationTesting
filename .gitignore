@@ -1,0 +1,26 @@
+# Ignore Python bytecode
+__pycache__/
+*.py[cod]
+
+# Ignore virtual environments
+.venv/
+env/
+venv/
+
+# Ignore IDE and editor settings
+.idea/
+.vscode/
+*.swp
+
+# Ignore build and distribution directories
+build/
+dist/
+
+# Ignore system files
+.DS_Store
+
+# Ignore everything in the Pictures directory
+Pictures/**/*
+
+# Allow only the Pages directory within Pictures
+!Pictures/Pages/image.png

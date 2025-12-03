@@ -1,0 +1,8 @@
+opencv-contrib-python
+opencv-python
+numpy
+pytesseract
+Pillow
+imutils
+Flask
+dearpygui
